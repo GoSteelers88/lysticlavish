@@ -127,6 +127,22 @@ export function TimeSelection({
           Available <span className="font-medium text-espresso-700">{getHoursSentence()}</span>. Questions?{' '}
           <a href="tel:+18774187759" className="text-gold-600 hover:text-gold-700">877-418-7759</a>.
         </p>
+        <p className="text-sm text-espresso-500 -mt-2 mb-4">
+          Need a same-day appointment? DM us on{' '}
+          <a
+            href="https://www.instagram.com/lysticlavishbeautybar"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gold-600 hover:text-gold-700"
+          >
+            Instagram
+          </a>{' '}
+          or email{' '}
+          <a href="mailto:llbrandowner@lystic-lavish.com" className="text-gold-600 hover:text-gold-700">
+            llbrandowner@lystic-lavish.com
+          </a>
+          .
+        </p>
 
         {/* Date Carousel */}
         <div className="flex gap-2 overflow-x-auto pb-2 no-scrollbar">

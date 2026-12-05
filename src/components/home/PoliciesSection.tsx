@@ -15,6 +15,7 @@ const policies = [
     content: `
       <ul class="space-y-2">
         <li>• Appointments can be booked online or by email request.</li>
+        <li>• Same-day appointments are accepted via Instagram DM or email.</li>
         <li>• A valid payment method is required to secure your booking.</li>
         <li>• Please arrive 5-10 minutes before your scheduled appointment.</li>
         <li>• First-time clients may need to complete a brief consultation form.</li>
